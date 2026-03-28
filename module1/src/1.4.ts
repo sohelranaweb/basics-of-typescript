@@ -1,12 +1,12 @@
 //  Basic Data Types
 
 //  String
-let firstName: string = "Sazid";
+let firstName: string = "Sohel";
 
 //  Typescript is smart . Even If We Have not gave any type it will infer the data type from our value.
 //  This is called typescript implicit data types
 
-let lastName: string = "Sazid";
+let lastName: string = "Rana";
 // we can also tell the data type explicitly
 
 // Number
@@ -29,7 +29,7 @@ let y: null = null;
 // If we do not declare and do not assign any value the typescript will infer as any type
 //  We can keep any type of data ts will not mind
 let d;
-d = "Sazid";
+d = "Sohel";
 d = true;
 
 // Basically we should not use any type, if wer use this we will not get the facilities of ts
@@ -59,11 +59,11 @@ let coordinates: [number, number] = [1, 2];
 
 // let ageName = [50, "Mr.Sazid"];
 // if we want we can chang the value by grabbing the index and add another value in the array as well
-// ageName[0] = "Mr.Sazid";
+// ageName[0] = "Mr.Sohel";
 // this is not right
 
-let ageName: [number, string, boolean] = [50, "Mr.Sazid", true];
+let ageName: [number, string, boolean] = [50, "Mr. Sohel", true];
 
-// ageName[0] = "Mr.Sazid";
+// ageName[0] = "Mr.Sohel";
 
 //  now we cant

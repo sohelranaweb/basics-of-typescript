@@ -2,7 +2,7 @@
 
 //  this is implicit type
 // const user = {
-//   firstName: "Sazid",
+//   firstName: "Sohel",
 //   middleName: "Abedin",
 //   lastName: "Persian",
 // };
