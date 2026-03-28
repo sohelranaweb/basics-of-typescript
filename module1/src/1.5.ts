@@ -9,16 +9,16 @@
 
 // explicit  and optional type
 const user: {
-  // company: "Programming Hero"; // this programming hero will become a type
+  // company: "Programming Hero"; // this programming hero will become a type --> literal types
   //  this type can be made using read only as well
   readonly company: string;
   firstName: string;
-  middleName?: string;
+  middleName?: string; // optional type
   lastName: string;
   isMarried: boolean;
 } = {
   company: "Programming Hero", // if we ant to write anything else except the defined literal types it will show type error
-  firstName: "Sazid",
+  firstName: "Sohel",
   lastName: "Persian",
   isMarried: true,
 };

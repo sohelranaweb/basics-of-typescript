@@ -185,13 +185,13 @@ console.log(course);
 
 ```ts
 //  String
-let firstName = "Sazid";
+let firstName = "Sohel";
 ```
 
 - we can also tell the data type explicitly
 
 ```ts
-let lastName: string = "Sazid";
+let lastName: string = "Sohel";
 ```
 
 - Number, Boolean, Null, Undefined Data Types
@@ -218,7 +218,7 @@ let y: null = null;
 
 ```ts
 let d;
-d = "Sazid";
+d = "Sohel";
 d = true;
 ```
 
@@ -267,18 +267,18 @@ let coordinates: [number, number] = [1, 2];
 - Without Tuple
 
 ```ts
-let ageName = [50, "Mr.Sazid"];
+let ageName = [50, "Mr.Sohel"];
 // if we want we can chang the value by grabbing the index and add another value in the array as well
-ageName[0] = "Mr.Sazid";
+ageName[0] = "Mr.Sohel";
 //  this is not right
 ```
 
 - Using Tuple
 
 ```ts
-let ageName: [number, string, boolean] = [50, "Mr.Sazid", true];
+let ageName: [number, string, boolean] = [50, "Mr.Sohel", true];
 
-// ageName[0] = "Mr.Sazid";
+// ageName[0] = "Mr.Sohel";
 
 //  now we cant
 ```
@@ -293,7 +293,7 @@ let ageName: [number, string, boolean] = [50, "Mr.Sazid", true];
 
 //  this is implicit type, this will automatically infer the types
 const user = {
-  firstName: "Sazid",
+  firstName: "Sohel",
   middleName: "Abedin",
   lastName: "Persian",
 };
@@ -312,7 +312,7 @@ const user: {
   isMarried: boolean;
 } = {
   company: "Programming Hero",
-  firstName: "Sazid",
+  firstName: "Sohel",
   lastName: "Persian",
   isMarried: true,
 };
@@ -330,7 +330,7 @@ const user: {
   isMarried: boolean;
 } = {
   company: "Programming Hero", // if we ant to write anything else except the defined literal types it will show type error
-  firstName: "Sazid",
+  firstName: "Sohel",
   lastName: "Persian",
   isMarried: true,
 };
@@ -349,7 +349,7 @@ const user: {
   isMarried: boolean;
 } = {
   company: "Programming Hero",
-  firstName: "Sazid",
+  firstName: "Sohel",
   lastName: "Persian",
   isMarried: true,
 };
@@ -375,7 +375,7 @@ const user: {
   isMarried: boolean;
 } = {
   company: "Programming Hero", // if we ant to write anything else except the defined literal types it will show type error
-  firstName: "Sazid",
+  firstName: "Sohel",
   lastName: "Persian",
   isMarried: true,
 };
@@ -440,7 +440,7 @@ add(2, 3);
 
 ```ts
 const poorUser = {
-  name: "Sazid",
+  name: "Sohel",
   balance: 0,
   // inside object arrow function do not work since we have to use "this" so we are using anonyms normal function
   addBalance(balance: number): string {
@@ -476,12 +476,12 @@ const newArray: number[] = arr.map((elem: number): number => elem * elem);
 ```ts
 // Spread Operator
 
-const bros1: string[] = ["Sazid", "Pazid", "Mazid", "Dazid"];
+const bros1: string[] = ["Sohel", "Pazid", "Mazid", "Dazid"];
 const bros2: string[] = ["Tonmoy", "Monmoy", "Chonmoy", "Donmoy"];
 
 //   bros1.push(bros2)
 // this is not right method since it will end up in a messed array
-//   output : ["Sazid", "Pazid", "Mazid", "Dazid", ["Tonmoy", "Monmoy", "Chonmoy", "Donmoy"]];
+//   output : ["Sohel", "Pazid", "Mazid", "Dazid", ["Tonmoy", "Monmoy", "Chonmoy", "Donmoy"]];
 // this is wrong since we want to push the values only so we have to use spread operator
 bros1.push(...bros2);
 
@@ -541,7 +541,7 @@ greetFriends("abul", "kabul", "babul");
     name: {
       firstName: "Shah",
       middleName: "Nawaz",
-      lastName: "Sazid",
+      lastName: "Sohel",
     },
     contactNo: "0170000000000",
     address: "Uganda",
@@ -585,7 +585,7 @@ const student1: {
   contactNo: string;
   address: string;
 } = {
-  name: "Sazid",
+  name: "Sohel",
   age: 50,
   gender: "male",
   contactNo: "01999999999999",
@@ -628,7 +628,7 @@ const student1: Student = {
 };
 
 const studen2: Student = {
-  name: "Sazid",
+  name: "Sohel",
   age: 50,
   gender: "male",
   contactNo: "01999999999999",
@@ -644,7 +644,7 @@ const studen2: Student = {
 type UserName = string;
 type IsAdmin = boolean;
 
-const userName: UserName = "Sazid";
+const userName: UserName = "Sohel";
 const isAdmin: IsAdmin = true;
 ```
 
