@@ -46,13 +46,13 @@ By conquering these topics, you'll be well on your way to becoming a TypeScript 
 ### Why Typescript?
 
 - Problem of Javascript
-  1. Dynamically Typed Language, For this reason we can declare any kind of variable any time, this is a problem, In small scale project we may catch but in large scale project we cant check the type checking error so easily.
+  1. Dynamically Typed Language, For this reason we can declare any kind of variable any time, this is a problem, In small scale project we may catch but in large scale project we can't check the type checking error so easily.
   2. In js if we do not go in run time we are not able to catch the error in run time
   3. Js do not support object oriented by default, we use syntactic sugar
 
 ![alt text](<WhatsApp Image 2025-04-30 at 19.05.28_034d2ca0.jpg>)
 
-- When the situation is like we need to work on a project that should be supported in older version browser, in this situation typescript helps us to choose in which version of js we want to work. Since at the end of the day typescript is converted in javascript and Typescript can be transpiled into older versions o0f javascript
+- When the situation is like we need to work on a project that should be supported in older version browser, in this situation typescript helps us to choose in which version of js we want to work. Since at the end of the day typescript is converted in javascript and Typescript can be transpiled into older versions of javascript
 
 ![alt text](<WhatsApp Image 2025-04-30 at 19.09.58_04f07054.jpg>)
 
@@ -518,7 +518,7 @@ const greetFriends = (friend1: string, friend2: string, friend3: string) => {
 greetFriends("abul", "kabul", "babul");
 ```
 
-- here is a problem if friend increases we haver to declare parameters manually, this is not right, here rest operator comes with a solution
+- here is a problem if friend increases we have to declare parameters manually, this is not right, here rest operator comes with a solution
 
 ```ts
 const greetFriends = (...friends: string[]) => {
@@ -561,7 +561,7 @@ greetFriends("abul", "kabul", "babul");
   // here we can not declare types while destructuring like this  const {name: { middleName: string }} = user; since ts can smartly detect the middleName should be which type
   ```
 
-  1. Array Destructuring
+  2. Array Destructuring
 
   ```ts
   // Array Destructuring
@@ -759,15 +759,39 @@ console.log(isAdult);
 ```ts
 const isAuthenticated = undefined;
 
-//   nullish
+//   nullish works with null and undefined
 const result1 = isAuthenticated ?? "Guest";
 
-//   difference with ternary
+//   difference with ternary. Ternary works with all falsy values that is null, empty and undefined 
 const result2 = isAuthenticated ? isAuthenticated : "Guest";
 console.log({ result1 }, { result2 });
+
 ```
 
 - Optional Chaining
+
+```ts
+type User={
+  name: string;
+  address: {
+    city: string;
+    road: string;
+    presentAddress: string;
+    permanentAddress?: string;
+  }
+} 
+```
+
+```ts
+ const user: User = {
+    name: "Persian",
+    address: {
+      city: "CTG",
+      road: "Rasta",
+      presentAddress: "Prithibi",
+    },
+  };
+  ```
 
 ```ts
 //   optional Chaining

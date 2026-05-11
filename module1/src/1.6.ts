@@ -18,7 +18,7 @@ const addArrow = (num1: number, num2: number): number => num1 + num2;
 // when a function is written inside an object it is called method
 
 const poorUser = {
-  name: "Sazid",
+  name: "Sohel",
   balance: 0,
   // inside object arrow function do not work since we have to use "this" so we are using anonyms normal function
   addBalance(balance: number): string {
